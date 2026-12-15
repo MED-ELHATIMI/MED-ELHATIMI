@@ -1,175 +1,115 @@
-<!-- Bannière d'en-tête avec vague animée -->
+<!-- En-tête minimaliste et clair -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:0EA5E9&height=200&section=header&text=Mohamed%20El%20Habib%20El%20Hatimi&fontSize=36&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineering%20Student%20%40%20EMSI%20Marrakech%20%7C%20Fullstack%20%26%20ML%20Developer&descAlignY=58&descSize=15" width="100%" alt="Header Banner" />
-</div>
-
-<!-- Sous-titre animé machine à écrire -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Building+Computer+Vision+%26+Applied+AI+Systems;End-to-End+ML+Pipelines+%26+Local+LLM+Agents;Fullstack+Engineering+(React+%7C+Flask+%7C+Java+%7C+.NET);4th-Year+Engineering+Student+(4IIR)+%40+EMSI+Marrakech" alt="Typing SVG" />
+  <h1>Mohamed El Habib El Hatimi</h1>
+  <p><strong>4th-Year Engineering Student (4IIR — AI & Data Science) @ EMSI Marrakech</strong></p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=2563EB&center=true&vCenter=true&width=680&lines=Applied+AI+%26+Computer+Vision+Systems;End-to-End+ML+Pipelines+%26+Local+LLMs;Fullstack+Engineering+(React+%7C+Flask+%7C+Java+%7C+.NET)" alt="Typing SVG" />
 </div>
 
 <br />
 
-<!-- Barre sociale + Compteur de vues -->
 <div align="center">
   <a href="https://www.linkedin.com/in/mohamed-elhabib-elhatimi/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:medelhatimi1245@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/MED-ELHATIMI?tab=repositories">
-    <img src="https://img.shields.io/badge/All_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=MED-ELHATIMI&label=VISITS&color=2563EB&style=for-the-badge" alt="Profile Views" />
-</div>
-
-<br />
-
-<!-- Section Présentation côte à côte (Terminal YAML + GIF / Visuel) -->
-<table>
-  <tr>
-    <td width="60%">
-      <h3>⚡ Qui suis-je ?</h3>
-      <p>
-        Élève-ingénieur en <strong>4ᵉ année (4IIR — Option IA & Data Science)</strong> à l'<strong>EMSI Marrakech</strong>, je conçois des solutions complètes alliant <strong>Intelligence Artificielle appliquée</strong> et <strong>ingénierie logicielle N-tiers</strong>.
-      </p>
-      <ul>
-        <li>🏢 <strong>Expérience :</strong> Stagiaire Ingénieur Logiciel chez <strong>Ménara Préfa (Menara Holding)</strong> — Conception de <em>SmartPointage</em> (reconnaissance faciale temps réel).</li>
-        <li>🏆 <strong>Engagement :</strong> Comité d'organisation du <strong>12ᵉ Forum EMSI</strong> & participant au <strong>NASA Space Apps Challenge</strong>.</li>
-        <li>🔬 <strong>Focus actuel :</strong> Pipelines Machine Learning, Vision par Ordinateur (<code>DeepFace</code>), LLM locaux (<code>Ollama</code>) et architectures Fullstack.</li>
-      </ul>
-    </td>
-    <td width="40%" align="center">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding animation" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 🏆 Trophées GitHub
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=MED-ELHATIMI&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+    <img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </div>
 
 ---
 
-### 🚀 Projets Phares & Architecture
+### À propos
 
-<!-- Cartes dynamiques automatiques pour tes dépôts -->
-<div align="center">
-  <a href="https://github.com/MED-ELHATIMI/solveur_Programmation_Lin-aire_Python">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MED-ELHATIMI&repo=solveur_Programmation_Lin-aire_Python&theme=default&title_color=2563EB&icon_color=2563EB" alt="Linear Programming Solver" />
-  </a>
-</div>
+- **Formation :** Élève-ingénieur en 4ᵉ année (**4IIR — Spécialité IA & Data Science**) à l'**EMSI Marrakech**.
+- **Expérience récente :** Stagiaire Ingénieur Logiciel chez **Ménara Préfa (Menara Holding)** — Conception de *SmartPointage*, plateforme web N-tiers de gestion des présences et du télétravail par reconnaissance faciale.
+- **Implication :** Membre du comité d'organisation du **12ᵉ Forum EMSI** et participant au **NASA Space Apps Challenge**.
 
-<br />
+---
+
+### Projets phares
 
 <details open>
-  <summary><strong>🔹 SmartPointage — Gestion des Présences & Télétravail par Reconnaissance Faciale (Ménara Préfa)</strong></summary>
+  <summary><strong>SmartPointage — Gestion des Présences & Télétravail (Ménara Préfa)</strong></summary>
   <br />
-  <table>
-    <tr>
-      <td>
-        <strong>Contexte :</strong> Développé en méthode Agile Scrum lors de mon stage chez <strong>Ménara Préfa (Menara Holding)</strong>.<br />
-        <strong>Architecture :</strong> <code>React.js</code> • <code>Tailwind CSS</code> • <code>WebRTC</code> • <code>Flask</code> • <code>DeepFace</code> • <code>SQLAlchemy</code> • <code>SQL Server</code><br />
-        <strong>Impact :</strong> Capture vidéo temps réel depuis le navigateur, vérification biométrique automatisée, suivi présentiel/télétravail et tableaux de bord RH.
-      </td>
-    </tr>
-  </table>
+  <ul>
+    <li><strong>Ce que c'est :</strong> Plateforme N-tiers développée en Agile Scrum pour le pointage présentiel et télétravail avec vérification faciale temps réel.</li>
+    <li><strong>Stack :</strong> <code>React.js</code> · <code>Tailwind CSS</code> · <code>WebRTC</code> · <code>Flask</code> · <code>DeepFace</code> · <code>SQLAlchemy</code> · <code>Microsoft SQL Server</code></li>
+  </ul>
 </details>
 
 <details>
-  <summary><strong>🔹 AI CV-to-Job Matcher & Simulateur d'Entretien Vocal (PFA 3IIR)</strong></summary>
+  <summary><strong>AI CV-to-Job Matcher & Simulateur d'Entretien Vocal (PFA 3IIR)</strong></summary>
   <br />
-  <table>
-    <tr>
-      <td>
-        <strong>Architecture :</strong> <code>React</code> • <code>Flask</code> • <code>Ollama (Local LLM)</code> • <code>RSS Scraping</code> • <code>SQL Server</code><br />
-        <strong>Fonctionnalités :</strong> Scraping automatique d'offres d'emploi, calcul de compatibilité sémantique CV/Offre et simulateur d'entretien vocal interactif.
-      </td>
-    </tr>
-  </table>
+  <ul>
+    <li><strong>Ce que c'est :</strong> Système de matching CV/offres (scraping RSS + LLM local) couplé à un simulateur d'entretien vocal.</li>
+    <li><strong>Stack :</strong> <code>React</code> · <code>Flask</code> · <code>Ollama</code> · <code>Microsoft SQL Server</code></li>
+  </ul>
 </details>
 
 <details>
-  <summary><strong>🔹 Heart Disease Classification Pipeline (Machine Learning Clinique)</strong></summary>
+  <summary><strong>Heart Disease Classification Pipeline (Machine Learning)</strong></summary>
   <br />
-  <table>
-    <tr>
-      <td>
-        <strong>Architecture :</strong> <code>Python</code> • <code>scikit-learn</code> • <code>XGBoost</code> • <code>pandas</code> • <code>NumPy</code><br />
-        <strong>Pipeline :</strong> Imputation par mode, filtrage des valeurs aberrantes par méthode <code>IQR</code>, standardisation et comparaison des classifieurs <code>RandomForest</code>, <code>AdaBoost</code> et <code>XGBoost</code>.
-      </td>
-    </tr>
-  </table>
+  <ul>
+    <li><strong>Ce que c'est :</strong> Pipeline ML complet (imputation par mode, traitement des outliers IQR, normalisation, comparaison Random Forest / AdaBoost / XGBoost).</li>
+    <li><strong>Stack :</strong> <code>Python</code> · <code>scikit-learn</code> · <code>XGBoost</code> · <code>pandas</code> · <code>NumPy</code></li>
+  </ul>
 </details>
 
 <details>
-  <summary><strong>🔹 Services Locaux Marrakech (Application Mobile Android Native)</strong></summary>
+  <summary><strong>Solveur de Programmation Linéaire</strong></summary>
   <br />
-  <table>
-    <tr>
-      <td>
-        <strong>Architecture :</strong> <code>Java</code> • <code>XML</code> • <code>Android Studio</code><br />
-        <strong>Fonctionnalités :</strong> Authentification et moteur de recherche multicritère par quartier de Marrakech, catégorie de service, budget max et note minimale.
-      </td>
-    </tr>
-  </table>
+  <ul>
+    <li><strong>Ce que c'est :</strong> Solveur modulaire d'optimisation linéaire basé sur <code>SciPy linprog</code> (moteur <code>HiGHS</code>) et structures typées.</li>
+    <li><strong>Stack :</strong> <code>Python</code> · <code>SciPy</code> · <code>NumPy</code></li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Services Locaux Marrakech (Android)</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Ce que c'est :</strong> Application mobile de services de proximité avec filtrage multicritère (quartier, catégorie, tarif max, note min).</li>
+    <li><strong>Stack :</strong> <code>Java</code> · <code>XML</code> · <code>Android Studio</code></li>
+  </ul>
 </details>
 
 ---
 
-### 🛠️ Écosystème Technique
+### Stack technique
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,react,flask,java,cs,cpp,js,html,css,tailwind,androidstudio,mysql,mongodb,neo4j,docker,linux,git,github,vscode&perline=10" alt="Tech Stack Icons" />
-</div>
+**IA, Data & Optimisation**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
-<br />
+**Web, Mobile & Logiciel**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-<div align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DeepFace-2B5B84?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-</div>
-
----
-
-### 📈 Statistiques & Activité Temps Réel
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MED-ELHATIMI&theme=github-light&color=2563EB&line=2563EB&point=1E3A8A&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MED-ELHATIMI&show_icons=true&theme=default&title_color=2563EB&icon_color=2563EB&hide_border=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=MED-ELHATIMI&theme=default&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MED-ELHATIMI&layout=compact&theme=default&title_color=2563EB&hide_border=true" alt="Top Languages" />
-</div>
+**Bases de données & Outils**  
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square&logo=oracle&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-### 💡 Citation Tech du Jour (Auto-actualisée)
+### Contributions par dépôt
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" alt="Dev Quote" />
-</div>
-
-<!-- Bannière de pied de page -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:2563EB,100:1E3A8A&height=110&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://github-contribution-card.vercel.app/api?username=MED-ELHATIMI&locale=fr" alt="GitHub Contribution Card" />
 </div>
