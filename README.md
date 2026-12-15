@@ -5,16 +5,16 @@
 <br />
 
 <div align="center">
-  <a href="[https://www.linkedin.com/in/mohamed-elhabib-elhatimi/](https://www.linkedin.com/in/mohamed-elhabib-elhatimi/)">
-    <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/mohamed-elhabib-elhatimi/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:medelhatimi1245@gmail.com">
-    <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="[https://github.com/MED-ELHATIMI?tab=repositories](https://github.com/MED-ELHATIMI?tab=repositories)">
-    <img src="[https://img.shields.io/badge/Explorer_mes_Dépôts-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explorer_mes_Dépôts-0F172A?style=for-the-badge&logo=github&logoColor=white)" alt="Repositories" />
+  <a href="https://github.com/MED-ELHATIMI?tab=repositories">
+    <img src="https://img.shields.io/badge/Explorer_mes_Dépôts-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
-  <img src="[https://komarev.com/ghpvc/?username=MED-ELHATIMI&label=VUES&color=2563EB&style=for-the-badge](https://komarev.com/ghpvc/?username=MED-ELHATIMI&label=VUES&color=2563EB&style=for-the-badge)" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=MED-ELHATIMI&label=VUES&color=2563EB&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br />
@@ -59,10 +59,10 @@
 ### 📊 Activité & Contributions GitHub
 
 <div align="center">
-  <img src="[https://github-contribution-card.vercel.app/api?username=MED-ELHATIMI&locale=fr](https://github-contribution-card.vercel.app/api?username=MED-ELHATIMI&locale=fr)" alt="GitHub Contribution Card" />
+  <img src="https://github-contribution-card.vercel.app/api?username=MED-ELHATIMI&locale=fr" alt="GitHub Contribution Card" />
 </div>
 
 <div align="center">
-  <img height="165" src="[https://github-readme-stats.vercel.app/api?username=MED-ELHATIMI&show_icons=true&theme=default&title_color=2563EB&icon_color=2563EB&hide_border=true](https://github-readme-stats.vercel.app/api?username=MED-ELHATIMI&show_icons=true&theme=default&title_color=2563EB&icon_color=2563EB&hide_border=true)" alt="GitHub Stats" />
-  <img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MED-ELHATIMI&layout=compact&theme=default&title_color=2563EB&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MED-ELHATIMI&layout=compact&theme=default&title_color=2563EB&hide_border=true)" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MED-ELHATIMI&show_icons=true&theme=default&title_color=2563EB&icon_color=2563EB&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MED-ELHATIMI&layout=compact&theme=default&title_color=2563EB&hide_border=true" alt="Top Languages" />
 </div>
